@@ -17,7 +17,7 @@
 
 ## 🧑‍💻 Sobre mí
 
-Soy técnico en Informática y trabajo en administración en OXI-GAS. Tengo experiencia práctica instalando Windows, configurando impresoras y resolviendo problemas de conectividad. También estudio IA y Robótica y desarrollo aplicaciones web.
+Soy técnico en Informática y trabajo en administración en OXI-GAS. Tengo experiencia práctica instalando Windows, configurando impresoras y resolviendo problemas de conectividad. También desarrollo aplicaciones web.
 
 Busco mi primer puesto de soporte IT. En mis proyectos aplico lo que aprendo a tareas concretas, como comparar listas de precios o preparar el repertorio de un coro.
 
@@ -75,9 +75,6 @@ Busco mi primer puesto de soporte IT. En mis proyectos aplico lo que aprendo a t
 ## 🎯 Actualmente
 
 ```text
-🤖 IA & Robótica
-   └── Explorando nuevas tecnologías y automatización
-
 💻 Full-Stack
    └── React + TypeScript + Supabase
 
