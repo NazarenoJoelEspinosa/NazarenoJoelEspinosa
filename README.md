@@ -2,14 +2,14 @@
 
 # 👋 Hola, soy Nazareno
 
-### 🤖 AI & Robotics Student · 💻 Full-Stack Developer
+### Técnico en Informática · Soporte IT · Desarrollo de herramientas web
 
-**Construyendo software útil, automatizando procesos y aprendiendo algo nuevo todos los días.**
+**Desarrollo herramientas para simplificar tareas del trabajo y de mi comunidad.**
 
 🇦🇷 Argentina
 
 <a href="https://nazarenojoelespinosa.github.io/Portfolio/"><img src="https://img.shields.io/badge/Portfolio-4F46E5?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
-<a href="https://github.com/NazarenoJoelEspinosa"><img src="https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=white"></a>
+<a href="https://www.linkedin.com/in/nazareno-espinosa-93222a2a3/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
 
 </div>
 
@@ -17,9 +17,9 @@
 
 ## 🧑‍💻 Sobre mí
 
-Soy estudiante de **IA y Robótica** y desarrollador **Full-Stack**.
+Soy técnico en Informática y trabajo en administración en OXI-GAS. Tengo experiencia práctica instalando Windows, configurando impresoras y resolviendo problemas de conectividad. También estudio IA y Robótica y desarrollo aplicaciones web.
 
-Me interesa crear aplicaciones que resuelvan problemas reales, combinando interfaces modernas, lógica de negocio, bases de datos y automatización.
+Busco mi primer puesto de soporte IT. En mis proyectos aplico lo que aprendo a tareas concretas, como comparar listas de precios o preparar el repertorio de un coro.
 
 ---
 
@@ -45,10 +45,11 @@ Me interesa crear aplicaciones que resuelvan problemas reales, combinando interf
 
 ## 🚀 Proyectos destacados
 
-- 🧭 **[Hoja de Ruta OxiGas](https://github.com/NazarenoJoelEspinosa/Hoja-de-ruta-oxigas)** — Gestión de clientes, pedidos y rutas de reparto.
-- 🏭 **[OxiGas Web](https://github.com/NazarenoJoelEspinosa/OxigasWeb)** — Sitio web para ferretería industrial y gases comprimidos.
-- 🧪 **[Control de Cilindros](https://github.com/NazarenoJoelEspinosa/control-de-cilindros)** — Gestión y control de cilindros.
-- 🌐 **[Portfolio](https://nazarenojoelespinosa.github.io/Portfolio/)** — Portfolio personal.
+- **[CompraCore](https://github.com/NazarenoJoelEspinosa/Control-de-precios-Compracore-)** — Compara listas de proveedores con un catálogo propio, permite revisar diferencias y exporta los cambios a Excel.
+- **[OXI-GAS Web](https://github.com/NazarenoJoelEspinosa/OxigasWeb)** — Sitio de la ferretería industrial y venta de gases comprimidos. [Ver sitio](https://oxigas.com.ar/).
+- **[Cancionero Santa Juana](https://github.com/NazarenoJoelEspinosa/cancionero-santa-juana)** — Ayuda al coro a preparar e imprimir el repertorio de cada misa y permite transponer acordes.
+- **[Hoja de Ruta OxiGas](https://github.com/NazarenoJoelEspinosa/Hoja-de-ruta-oxigas)** — Gestión de clientes, pedidos y rutas de reparto.
+- **[Control de Cilindros](https://github.com/NazarenoJoelEspinosa/control-de-cilindros)** — Gestión y control de cilindros.
 
 ---
 
@@ -84,7 +85,7 @@ Me interesa crear aplicaciones que resuelvan problemas reales, combinando interf
    └── Transformando procesos cotidianos en aplicaciones
 
 🚀 Próximo objetivo
-   └── Seguir construyendo, aprendiendo y mejorando
+   └── Conseguir mi primer puesto de soporte IT
 ```
 
 ---
